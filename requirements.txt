@@ -1,0 +1,19 @@
+# Tally to Odoo Migration Tool
+# Python 3.10+ required
+
+# HTTP requests for Tally XML API
+requests>=2.31.0
+
+# XML parsing
+xmltodict>=0.13.0
+lxml>=5.1.0
+
+# Data processing
+pandas>=2.1.0
+
+# Excel file generation
+openpyxl>=3.1.2
+
+# Optional: for development/testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
